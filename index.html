@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>MTD Checklist — Find Out When Making Tax Digital Applies to You</title>
+<meta name="description" content="MTD Checklist: find out when Making Tax Digital applies to you. Free 3-question checker covering the £50,000, £30,000 and £20,000 thresholds for sole traders and landlords." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap navrow">
+    <div class="brand"><span class="dot"></span>MTD Checklist</div>
+    <a href="#checker" class="navcta">Check if I'm affected</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Making Tax Digital for Income Tax · 2026–2028 rollout</div>
+    <h1>Find out when you need to start Making Tax Digital</h1>
+    <p class="lede">Find out when Making Tax Digital applies to you. Answer three questions and get a straight answer — no email required.</p>
+    <div class="hero-ctas">
+      <a href="#checker" class="btn-primary">Check my status — free</a>
+      <a href="#explainer" class="btn-secondary">What is MTD, in plain English?</a>
+    </div>
+    <ul class="trust-row">
+      <li>Based on HMRC published thresholds</li>
+      <li>Updated for the 2026–2028 rollout</li>
+      <li>No email required</li>
+      <li>Takes 30 seconds</li>
+    </ul>
+  </div>
+</section>
+
+<section class="staircase section-border">
+  <div class="wrap">
+    <div class="staircase-head">
+      <h2>The net gets wider every year</h2>
+      <div class="count">780,000 people affected from 2026 · a further 970,000 from 2027</div>
+    </div>
+    <div class="steps">
+      <div class="step">
+        <div class="yr">From 6 April 2026</div>
+        <div class="thresh">£50,000</div>
+        <div class="who">Income above this in 2024/25</div>
+        <div class="bar"></div>
+      </div>
+      <div class="step">
+        <div class="yr">From 6 April 2027</div>
+        <div class="thresh">£30,000</div>
+        <div class="who">Income above this in 2025/26</div>
+        <div class="bar"></div>
+      </div>
+      <div class="step">
+        <div class="yr">From 6 April 2028</div>
+        <div class="thresh">£20,000</div>
+        <div class="who">Income above this in 2026/27</div>
+        <div class="bar"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="checker" class="section-border">
+  <div class="wrap">
+    <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center;max-width:600px;">
+      <div class="eyebrow" style="justify-content:center;">Free checker</div>
+      <h2>Am I affected, and from when?</h2>
+      <p>Three quick questions. Your answer appears instantly — nothing is sent anywhere.</p>
+    </div>
+
+    <div class="checker-card">
+      <div class="progress">
+        <span class="p1 done"></span><span class="p2"></span><span class="p3"></span>
+      </div>
+
+      <!-- Q1 -->
+      <div class="q active" data-q="1">
+        <div class="q-label">Question 1 of 3</div>
+        <h3>What kind of income do you have?</h3>
+        <div class="opts" data-group="type">
+          <div class="opt" data-value="sole">Sole trader / self-employed <span class="tick">✓</span></div>
+          <div class="opt" data-value="landlord">Landlord (property income) <span class="tick">✓</span></div>
+          <div class="opt" data-value="both">Both self-employed and a landlord <span class="tick">✓</span></div>
+        </div>
+        <div class="q-actions">
+          <button class="btn-back" disabled>Back</button>
+          <button class="btn-next" data-next disabled>Continue</button>
+        </div>
+      </div>
+
+      <!-- Q2 -->
+      <div class="q" data-q="2">
+        <div class="q-label">Question 2 of 3</div>
+        <h3>Roughly what's your combined gross income from this?</h3>
+        <input type="number" class="num-input" id="incomeInput" placeholder="£ e.g. 45000" min="0" step="1000" inputmode="numeric" />
+        <div class="num-hint">Gross income before expenses — not profit. If you're both self-employed and a landlord, add both together.</div>
+        <div class="q-actions">
+          <button class="btn-back" data-back>Back</button>
+          <button class="btn-next" data-next disabled>Continue</button>
+        </div>
+      </div>
+
+      <!-- Q3 -->
+      <div class="q" data-q="3">
+        <div class="q-label">Question 3 of 3</div>
+        <h3>Which tax year is that income for?</h3>
+        <div class="opts" data-group="year">
+          <div class="opt" data-value="2425">2024–25 (ended 5 April 2025) <span class="tick">✓</span></div>
+          <div class="opt" data-value="2526">2025–26 (ends 5 April 2026) <span class="tick">✓</span></div>
+          <div class="opt" data-value="2627">2026–27 (ends 5 April 2027) <span class="tick">✓</span></div>
+        </div>
+        <div class="q-actions">
+          <button class="btn-back" data-back>Back</button>
+          <button class="btn-next" data-next disabled>See my answer</button>
+        </div>
+      </div>
+
+      <!-- RESULT -->
+      <div class="result" id="result"></div>
+    </div>
+  </div>
+</section>
+
+<section id="explainer" class="section-border">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">In plain English</div>
+      <h2>What Making Tax Digital for Income Tax actually changes</h2>
+      <p>No jargon — just what's different from what you do today.</p>
+    </div>
+    <div class="explain-grid">
+      <div class="explain-card">
+        <div class="n">01</div>
+        <h4>One annual return becomes four updates</h4>
+        <p>Instead of a single Self Assessment return each January, you send HMRC a quarterly summary of income and expenses — four times a year, plus a Final Declaration that replaces the old return.</p>
+      </div>
+      <div class="explain-card">
+        <div class="n">02</div>
+        <h4>You need HMRC-compatible software</h4>
+        <p>HMRC doesn't provide its own software. You keep digital records and submit through a recognised product — spreadsheets alone don't qualify unless paired with bridging software.</p>
+      </div>
+      <div class="explain-card">
+        <div class="n">03</div>
+        <h4>The first deadline is tighter than you'd think</h4>
+        <p>Once you're in, your first quarterly update for the April–June quarter is typically due by 7 August that year — not January. Missed updates can trigger points-based penalties.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="software" class="section-border">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Get set up</div>
+      <h2>MTD-compatible software</h2>
+      <p>If you're affected, you'll need HMRC-recognised software before your start date — HMRC doesn't provide its own. Here's which one tends to fit which situation.</p>
+    </div>
+
+    <table class="compare-table">
+      <thead>
+        <tr><th>Software</th><th>Best for</th><th></th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>FreeAgent</td>
+          <td>Freelancers and small sole traders</td>
+          <td><a href="#" class="go">Compare →</a></td>
+        </tr>
+        <tr>
+          <td>Xero</td>
+          <td>Growing businesses, multiple income streams</td>
+          <td><a href="#" class="go">Compare →</a></td>
+        </tr>
+        <tr>
+          <td>QuickBooks</td>
+          <td>Anyone working with an accountant already on it</td>
+          <td><a href="#" class="go">Compare →</a></td>
+        </tr>
+        <tr>
+          <td>Hammock</td>
+          <td>Landlords with one or more rental properties</td>
+          <td><a href="#" class="go">Compare →</a></td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="software-grid">
+      <div class="software-card">
+        <span class="badge">SOLE TRADERS</span>
+        <h4>Xero</h4>
+        <p>Broad accounting software with strong bank feed automation. Good if you want one tool for invoicing and MTD together.</p>
+        <a href="#" class="go">Compare plans →</a>
+      </div>
+      <div class="software-card">
+        <span class="badge">SOLE TRADERS</span>
+        <h4>QuickBooks</h4>
+        <p>Widely used by accountants — a solid pick if you already work with a bookkeeper who's on QuickBooks.</p>
+        <a href="#" class="go">Compare plans →</a>
+      </div>
+      <div class="software-card">
+        <span class="badge">FREELANCERS</span>
+        <h4>FreeAgent</h4>
+        <p>Built for small sole traders and freelancers — simple day-to-day bookkeeping without the extras you won't use.</p>
+        <a href="#" class="go">Compare plans →</a>
+      </div>
+      <div class="software-card">
+        <span class="badge">LANDLORDS</span>
+        <h4>Hammock</h4>
+        <p>Built specifically for landlords — automatically categorises rental income and expenses per property.</p>
+        <a href="#" class="go">Compare plans →</a>
+      </div>
+    </div>
+    <p class="affiliate-note">Some links on this page are affiliate links — if you sign up through one, we may earn a commission at no extra cost to you. This doesn't affect which threshold or start date applies to you, and we only list software genuinely built for MTD for Income Tax.</p>
+  </div>
+</section>
+
+<section id="accountant-help" class="section-border">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Prefer not to deal with it yourself</div>
+      <h2>Get matched with an accountant who handles MTD</h2>
+      <p>Some people would rather hand the quarterly updates to someone else. Tell us a bit about your situation and we'll pass it to an accountant who covers MTD for Income Tax — no obligation to use them.</p>
+    </div>
+    <form class="lead-form" action="https://formspree.io/f/xzdnwpvn" method="POST">
+      <div class="lead-row">
+        <div class="lead-field">
+          <label for="leadName">Name</label>
+          <input type="text" id="leadName" name="name" required />
+        </div>
+        <div class="lead-field">
+          <label for="leadEmail">Email</label>
+          <input type="email" id="leadEmail" name="email" required />
+        </div>
+      </div>
+      <div class="lead-field">
+        <label for="leadSituation">What's your situation?</label>
+        <select id="leadSituation" name="situation">
+          <option value="sole">Sole trader</option>
+          <option value="landlord">Landlord</option>
+          <option value="both">Both</option>
+        </select>
+      </div>
+      <button type="submit" class="btn-primary" style="width:100%;">Request a callback</button>
+      <p class="lead-note">We pass your details to a vetted accountancy partner. They may contact you about their services. We may receive a referral fee — this doesn't affect what you're quoted.</p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="disclaimer">
+      <strong>This is not tax advice.</strong> MTD Checklist gives a plain-English summary of HMRC's published Making Tax Digital for Income Tax rules to help you work out if and when you're likely to be affected. It isn't a substitute for checking your own HMRC correspondence or Self Assessment figures. For your specific situation — especially if your income is close to a threshold, or you have exemptions, joint ownership, or overseas income — consult a qualified accountant or use HMRC's own eligibility tool at gov.uk.
+    </div>
+    <div class="footlinks">
+      <a href="#checker">Free checker</a>
+      <a href="#explainer">What is MTD</a>
+      <a href="#software">Software</a>
+      <a href="mtd-sole-trader-checklist.html">Sole trader checklist</a>
+      <a href="making-tax-digital-landlords-2026.html">Landlord guide</a>
+      <a href="do-i-need-mtd-if-i-earn-40000.html">£40,000 example</a>
+      <a href="best-mtd-software-landlords.html">Best software for landlords</a>
+      <a href="https://www.gov.uk/guidance/check-if-youre-eligible-for-making-tax-digital-for-income-tax">HMRC's own guidance ↗</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var state = { type:null, income:null, year:null };
+  var qs = document.querySelectorAll('.q');
+  var progress = document.querySelectorAll('.progress span');
+  var current = 1;
+
+  function showQ(n){
+    qs.forEach(function(q){ q.classList.toggle('active', q.dataset.q == n); });
+    progress.forEach(function(p,i){ p.classList.toggle('done', i < n); });
+    current = n;
+  }
+
+  // Option selects (Q1 + Q3)
+  document.querySelectorAll('.opts').forEach(function(group){
+    group.addEventListener('click', function(e){
+      var opt = e.target.closest('.opt');
+      if(!opt) return;
+      group.querySelectorAll('.opt').forEach(function(o){ o.classList.remove('selected'); });
+      opt.classList.add('selected');
+      var key = group.dataset.group === 'type' ? 'type' : 'year';
+      state[key] = opt.dataset.value;
+      var nextBtn = group.closest('.q').querySelector('[data-next]');
+      nextBtn.disabled = false;
+    });
+  });
+
+  // Income input (Q2)
+  var incomeInput = document.getElementById('incomeInput');
+  incomeInput.addEventListener('input', function(){
+    var q2next = document.querySelector('.q[data-q="2"] [data-next]');
+    q2next.disabled = incomeInput.value === '' || Number(incomeInput.value) < 0;
+  });
+
+  // Back buttons
+  document.querySelectorAll('[data-back]').forEach(function(btn){
+    btn.addEventListener('click', function(){ showQ(current - 1); });
+  });
+
+  // Next buttons
+  document.querySelectorAll('[data-next]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(current === 2){ state.income = Number(incomeInput.value); }
+      if(current < 3){ showQ(current + 1); }
+      else { renderResult(); }
+    });
+  });
+
+  function fmtMoney(n){
+    return '£' + Number(n).toLocaleString('en-GB');
+  }
+
+  function renderResult(){
+    var thresholds = {
+      '2425': { amount:50000, start:'6 April 2026', label:'2024–25' },
+      '2526': { amount:30000, start:'6 April 2027', label:'2025–26' },
+      '2627': { amount:20000, start:'6 April 2028', label:'2026–27' }
+    };
+    var t = thresholds[state.year];
+    var affected = state.income > t.amount;
+    document.querySelectorAll('.q').forEach(function(q){ q.classList.remove('active'); });
+    document.querySelectorAll('.progress span').forEach(function(p){ p.classList.add('done'); });
+
+    var result = document.getElementById('result');
+    result.classList.add('active');
+
+    var incomeStr = fmtMoney(state.income);
+    var typeLabel = state.type === 'sole' ? 'self-employment' : state.type === 'landlord' ? 'property' : 'self-employment and property';
+
+    if(affected){
+      result.innerHTML =
+        '<span class="result-flag affected">● Affected</span>' +
+        '<h3>Based on what you told us, you\'re expected to use MTD for Income Tax.</h3>' +
+        '<p>Your ' + typeLabel + ' income of ' + incomeStr + ' for ' + t.label + ' is above the £' + t.amount.toLocaleString('en-GB') + ' threshold that applies to that tax year.</p>' +
+        '<div class="date-pill">Mandatory from ' + t.start + '</div>' +
+        '<ul class="result-list">' +
+          '<li>You\'ll need HMRC-recognised software before that date — see the software section below.</li>' +
+          '<li>Instead of one annual Self Assessment return, you\'ll send four quarterly updates plus a Final Declaration.</li>' +
+          '<li>Double-check the exact figure against your actual tax return — this is an estimate, not a confirmation from HMRC.</li>' +
+        '</ul>' +
+        '<div class="result-ctas">' +
+          '<a href="#software" class="btn-primary">Compare MTD software →</a>' +
+          '<a href="#accountant-help" class="btn-secondary">Get matched with an accountant →</a>' +
+        '</div>' +
+        '<button class="restart" id="restartBtn">Start again</button>';
+    } else {
+      var nextThreshold = state.year === '2425' ? '£30,000 for 2025–26 (from April 2027)' :
+                          state.year === '2526' ? '£20,000 for 2026–27 (from April 2028)' :
+                          'a lower threshold, if one is announced beyond 2028';
+      result.innerHTML =
+        '<span class="result-flag notyet">● Not yet affected</span>' +
+        '<h3>Based on what you told us, you\'re not required to use MTD yet.</h3>' +
+        '<p>Your ' + typeLabel + ' income of ' + incomeStr + ' for ' + t.label + ' is at or below the £' + t.amount.toLocaleString('en-GB') + ' threshold for that year.</p>' +
+        '<ul class="result-list">' +
+          '<li>Keep an eye on ' + nextThreshold + ' — you can check again nearer the time.</li>' +
+          '<li>You can still sign up voluntarily if you\'d rather get ahead of it.</li>' +
+          '<li>If your income is close to the threshold, it\'s worth checking the exact figure with your accountant.</li>' +
+        '</ul>' +
+        '<div class="result-ctas">' +
+          '<a href="#software" class="btn-secondary">See MTD software anyway →</a>' +
+        '</div>' +
+        '<button class="restart" id="restartBtn">Check a different scenario</button>';
+    }
+
+    document.getElementById('restartBtn').addEventListener('click', function(){
+      state = { type:null, income:null, year:null };
+      incomeInput.value = '';
+      document.querySelectorAll('.opt.selected').forEach(function(o){ o.classList.remove('selected'); });
+      document.querySelectorAll('[data-next]').forEach(function(b){ b.disabled = true; });
+      result.classList.remove('active');
+      showQ(1);
+    });
+  }
+})();
+</script>
+
+</body>
+</html>
